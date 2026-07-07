@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:minierp;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.H2Dialect
+    open-in-view: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+logging:
+  level:
+    com.minierp: DEBUG
+    org.hibernate.SQL: DEBUG

@@ -1,0 +1,181 @@
+
+Design a login page for a web-based ERP system called "ERP Mini".
+Style: clean, professional, centered card layout.
+Include: company logo placeholder at top, "ERP Mini" title,
+username input field, password input field with show/hide toggle,
+"Login" primary button (deep blue #1E4E8F), 
+subtle footer text "© 2024 ERP Mini".
+Background: light gray (#F5F7FA) with a soft geometric pattern or 
+solid split — left side brand color, right side login form.
+No register link needed.
+
+
+Design a main app shell for a desktop ERP web application (1440px).
+Include:
+- Left sidebar (240px wide, dark navy #19376D background) with:
+  navigation menu items: Dashboard, Master Data, Purchase, 
+  Inventory, Sales, Accounting, Settings.
+  Each item has an icon + label. Active state highlighted.
+  User avatar + name at the bottom of sidebar.
+- Top bar (white, 64px height) with:
+  current page title on the left,
+  search bar in the center,
+  notification bell icon + user avatar dropdown on the right.
+- Main content area (white/light gray background, right of sidebar).
+Style: clean, professional, enterprise dashboard.
+
+
+Design a dashboard page for a desktop ERP web application.
+Use the main shell layout (dark navy sidebar + white topbar).
+Main content area includes:
+
+Top row — 4 summary stat cards (side by side):
+- "Total Revenue This Month" with upward trend icon, blue accent
+- "Total Purchases This Month" with shopping icon, purple accent  
+- "Open Sales Orders" with box icon, orange accent
+- "Unpaid Invoices" with invoice icon, red accent
+
+Middle row:
+- Large bar chart (left, 60% width): "Monthly Revenue Trend" 
+  showing last 6 months
+- Pie chart (right, 40% width): "Sales by Category"
+
+Bottom row — 2 tables side by side:
+- "Low Stock Alert" table: Item Name | Stock | Min Stock | Status
+- "Overdue Receivables" table: Customer | Invoice | Due Date | Amount
+
+Style: white cards with subtle shadow, rounded corners (8px),
+clean typography, data-focused layout.
+
+
+Design a product/item list page for a desktop ERP web application.
+Use the main shell layout.
+Page title: "Items" with a "+ Add Item" primary button (blue) top right.
+
+Include:
+- Search bar + filter dropdown (by category) on the left of toolbar
+- Data table below with columns:
+  Code | Name | Unit | Cost Price | Sell Price | Min Stock | Stock | Actions
+  Actions column: Edit icon button + Delete icon button
+- Pagination at the bottom (showing "Showing 1-10 of 48 items")
+- Empty state illustration if no data
+- Each row alternates subtle background for readability
+
+Style: clean enterprise table, sortable column headers with sort arrows,
+subtle row hover state, professional typography.
+
+
+Design a modal dialog for creating/editing an item in a desktop ERP app.
+Dialog size: 560px wide, centered overlay with dark backdrop.
+Title: "Add New Item" with X close button top right.
+
+Form fields (2-column grid layout):
+- Item Code (text input, required)
+- Item Name (text input, required)
+- Unit (dropdown: pcs, kg, liter, box)
+- Category (dropdown)
+- Cost Price (number input with Rp prefix)
+- Sell Price (number input with Rp prefix)
+- Minimum Stock (number input)
+- Description (textarea, full width, spans both columns)
+
+Bottom action bar:
+- "Cancel" ghost button (left)
+- "Save Item" primary blue button (right)
+
+Style: clean form layout, clear field labels above inputs,
+subtle validation states (red border for error, green for valid).
+
+
+Design a create purchase order form page for a desktop ERP web app.
+Full page layout (not modal), use main shell.
+Page title: "Create Purchase Order" with breadcrumb: Purchase > PO List > Create
+
+Top section — header info (card):
+- Supplier (searchable dropdown, required)
+- PO Date (date picker)
+- Notes (textarea)
+
+Middle section — line items table (card):
+Header: "Order Items" + "+ Add Item" button
+Table columns: # | Item (searchable) | Qty | Unit | Unit Price | Subtotal | Delete
+- At least 2 filled example rows
+- Last row: "+ Add Another Item" link button
+- Table footer: subtotal, tax (0%), total amount (right-aligned, larger font)
+
+Bottom action bar (sticky or at page bottom):
+- "Save as Draft" ghost button
+- "Confirm PO" primary blue button
+
+Style: professional form layout, the line items table is the focal point,
+currency formatted with Rp prefix, clean card containers with subtle shadow.
+
+
+
+Design an inventory stock balance page for a desktop ERP web app.
+Use main shell layout. Page title: "Inventory Stock"
+
+Top toolbar:
+- Search by item name
+- Filter by warehouse (dropdown)
+- Filter by stock status: All | Normal | Low Stock | Out of Stock
+
+Data table:
+Columns: Item Code | Item Name | Warehouse | Unit | Qty On Hand | Min Stock | Status | Action
+- Status badge: green "Normal", orange "Low Stock", red "Out of Stock"
+- Action: "View Card" button (view stock movements)
+
+Below or beside table — summary cards:
+- Total SKU
+- Low Stock Items count (orange)
+- Out of Stock count (red)
+
+Style: status badges are colored pills, table is sortable,
+low stock rows subtly highlighted in light orange background.
+
+
+Design a trial balance page for a desktop ERP accounting module.
+Use main shell layout. Page title: "Trial Balance"
+
+Top filter bar:
+- "As of Date" date picker
+- "Generate" primary button
+
+Result section (full width card):
+Table with columns:
+Account Code | Account Name | Account Type | Debit | Credit
+Group rows by account type (Asset, Liability, Equity, Revenue, Expense)
+with group header rows in light blue background.
+
+Table footer row (bold, highlighted):
+"TOTAL" | — | — | [sum debit] | [sum credit]
+If balanced: show green checkmark badge "✓ Balanced"
+If not: show red badge "✗ Not Balanced"
+
+Style: accounting-style table, monospace font for numbers,
+right-aligned numeric columns, clear group separators,
+professional and data-dense but readable.
+
+
+Design a sales invoice print preview modal/page for an ERP web app.
+A4 paper style (white card, centered, shadow, 794px wide).
+
+Invoice layout:
+Top: Company name + logo left, "INVOICE" title right in large bold
+Below header: Invoice number, invoice date, due date (right side)
+Bill To section: Customer name, address
+
+Line items table:
+# | Description | Qty | Unit Price | Amount
+Minimum 2-3 rows
+
+Summary (right-aligned bottom):
+Subtotal, Tax (0%), TOTAL (larger, bold, blue)
+
+Footer: payment instructions, thank you note
+
+Action buttons outside the paper (top right):
+"Print" button + "Close" button
+
+Style: clean professional invoice, A4 proportions,
+suitable for printing, minimal color (blue accents only for totals/header).

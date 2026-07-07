@@ -1,0 +1,54 @@
+# ─── Dependencies ───
+node_modules/
+.pnpm-store/
+
+# ─── Build output ───
+dist/
+build/
+target/
+*.class
+*.jar
+*.war
+
+# ─── IDE ───
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+
+# ─── Environment & Secrets ───
+.env
+.env.local
+.env.*.local
+application-local.yml
+application-prod.yml
+
+# ─── Logs ───
+*.log
+logs/
+tmp/
+
+# ─── Backend ───
+backend/.gradle/
+backend/build/
+backend/out/
+backend/app/build/
+backend/app/out/
+!backend/gradle/wrapper/gradle-wrapper.jar
+
+# ─── Frontend ───
+*.tsbuildinfo
+
+# ─── Misc ───
+*.pid
+coverage/
+.nyc_output/

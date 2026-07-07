@@ -1,0 +1,23 @@
+# ╔══════════════════════════════════════════════════╗
+# ║   MINI-ERP — Example Configuration              ║
+# ║   Copy this to application-prod.yml for         ║
+# ║   production and fill in real values.           ║
+# ╚══════════════════════════════════════════════════╝
+
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://your-db-host:5432/minierp
+    username: your-db-username
+    password: your-db-password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+app:
+  jwt:
+    # Generate a secure key: openssl rand -base64 64
+    secret: "your-base64-encoded-secret-key-here"
+    expiration-ms: 86400000  # 24 hours
